@@ -1,7 +1,7 @@
 {
   "schema": "ova-repository-stats/1.0",
   "repository": "j0hnhaas/open-video-archiver",
-  "updated_at": "2026-12-29T10:57:20.732087Z",
+  "updated_at": "2026-12-30T10:44:20.361951Z",
   "traffic": {
     "views": {},
     "clones": {}
@@ -1321,6 +1321,22 @@
     },
     {
       "date": "2026-12-29",
+      "stars": 0,
+      "forks": 0,
+      "subscribers": 0,
+      "open_issues": 0,
+      "release_downloads_total": 18,
+      "release_assets": {
+        "v1.0.0": {
+          "Open-Video-Archiver-1.0-Windows-x64-Portable.zip": 17,
+          "Open-Video-Archiver-1.0-Windows-x64-Portable.zip.sha256": 1
+        }
+      },
+      "traffic_status": "unavailable",
+      "traffic_note": "TRAFFIC_TOKEN is not configured"
+    },
+    {
+      "date": "2026-12-30",
       "stars": 0,
       "forks": 0,
       "subscribers": 0,
